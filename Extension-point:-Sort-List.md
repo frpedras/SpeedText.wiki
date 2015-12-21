@@ -1,4 +1,4 @@
-This extension point was created so another plugin can interact with Speedtext and sort the sugestion list so it can be more friendly user according to the order needed.
+This extension point was created so another plugin can interact with Speedtext and sort the suggestion list so it can be more friendly user according to the order needed.
 
 For example, lets imagine this sugestion list with 3 variables:
 
@@ -13,4 +13,4 @@ It may be more friendly user to you if it was in alphabetical order, like this:
 
 To use this extension point you must implement the interface "SpeedTextSortList".
 It has only one method: public Collection<String> sortList(Collection<String> list)
-It receives the sugestion list (everytime the button "Sugestion" is pressed) and expects a list with the same content but in different order.
+It receives the suggestion list (everytime the button "Suggestion" is pressed) and expects a list with the same content but in different order.
