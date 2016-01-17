@@ -21,4 +21,4 @@ It receives two strings, If String a must appear before String b in the suggesti
 * _public String getName()_
 It returns the name that appears on the combo list to select wich sort the user wants or no sort at all.
 
-        ![](http://i.imgur.com/yPOkEBF.png)
+ ![](http://i.imgur.com/yPOkEBF.png)
