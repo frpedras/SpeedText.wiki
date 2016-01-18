@@ -7,4 +7,9 @@ Example of extension that only add info+index to each item:
 
 ![](http://i.imgur.com/XndsMEs.png)
 
-To use this extension point you must implement the interface "SpeedTextExtraInfo". It has only one method: public Collection<String> extraInfo(Collection<String> list, File file) It receives the suggestion list and a file (everytime the button "Suggest" is pressed) and expects a list(only with the new info) with the same size and the order of the param list. The file is the class that contains the variables, fields or methods of the suggest list.
+To use this extension point you must implement the interface "SpeedTextExtraInfo". 
+It has 2 methods:
+
+* _public String extraInfo(String s, File file)_ It receives a String with the name of a method/variable and the File where the method/variable can be found. It expects to get a String with extra info to add to the suggestion list column.
+
+* _public String getName()_ It returns the name that appears on the combo list to select wich extra info the user wants or no extra info at all.
